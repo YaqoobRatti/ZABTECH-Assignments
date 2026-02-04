@@ -1,0 +1,42 @@
+body {
+	margin: 0;
+	padding: 0;
+	
+	background-image: url("logo.webp");
+	background-size: cover;
+	background-position: center;
+	
+	font-family: Arial;
+}
+
+.login-box {
+	width: 300px;
+	padding: 20px;
+	
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background: rgba(0, 0, 0, 0.6);
+	color: white;
+	text-align: center;
+	border-radius: 10px;
+}
+
+.login-box input {
+	width: 90px;
+	padding: 8px;
+	border: none;
+	outline: none;
+}
+
+.login-box button {
+	width: 100px;
+	padding: 8px;
+	border: none;
+	cursor: pointer;
+}
+
+
+
+

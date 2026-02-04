@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.navbar {
+  background-color: black;
+  padding: 15px 40px;
+  overflow: hidden;
+  border-bottom: 2px solid red;
+}
+
+.logo {
+  float: left;
+}
+
+.logo img {
+  height: 60px;
+}
+
+.menu {
+  float: right;
+  margin-top: 10px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: red;
+}
+
+.hero {
+  background-color: black;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  color: red;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  font-size: 16px;
+  color: white;
+}
+
+.hero button {
+  background-color: red;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: darkred;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin: 40px 0 15px;
+  color: white;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: red;
+  margin: 12px auto 0;
+}
+
+.services {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 40px 30px;
+  text-align: center;
+}
+
+.service-box {
+  width: 22%;
+  float: left;
+  margin: 1%;
+  padding: 30px 10px;
+  background-color: black;
+  border: 2px solid red;
+  font-weight: bold;
+  color: white;
+}
+
+.service-box:hover {
+  background-color: red;
+  color: white;
+}
+
+.portfolio {
+  overflow: hidden;
+  padding: 20px 40px 60px;
+}
+
+.portfolio-box {
+  width: 30%;
+  height: 200px;
+  float: left;
+  margin: 1.5%;
+  border: 3px solid red;
+  background-color: black;
+  overflow: hidden;
+}
+
+.portfolio-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-box:hover {
+  opacity: 0.85;
+  transform: scale(2);
+}
+
+.testimonial {
+  background-color: black;
+  text-align: center;
+  padding: 70px 20px;
+  border-top: 2px solid red;
+}
+
+.testimonial p {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  font-style: italic;
+  color: white;
+}
+
+.testimonial strong {
+  color: red;
+}
